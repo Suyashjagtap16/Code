@@ -1,0 +1,40 @@
+How to setup the Soft computing : exam software 
+
+
+
+1. then open vs code and create a new folder 
+
+2. open new terminal 
+
+3.check if the git is installed in the pc or not ( then install git if not installed )  
+	how to check ? Run using this command : 
+	git --version
+
+4.check if python is installed or not ( then download python 3.11 from chrome and install it ) and check if itis installed or not in the terminal using this command 
+	python --version 
+	
+
+5. then create .env folder using this command : 
+
+	python -m venv .venv
+
+6. Then activate the environment using this command : 
+
+	.\.venv\Scripts\Activate.ps1  
+
+*** if the environment is not activating use this command in the vscode terminal 
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+.\.venv\Scripts\Activate.ps1 
+done activate houn jail 
+
+
+6. then run the app.py using this command
+	streamlit run app.py     or     python -m streamlit run app.py 
+
+
+python -m pip install matplotlib
+
+
+install all requirements (dependencies ) 
+python -m pip install -e .
